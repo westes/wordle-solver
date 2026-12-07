@@ -10385,7 +10385,6 @@ stems
 stend
 steno
 stens
-stent
 steps
 stept
 stere
