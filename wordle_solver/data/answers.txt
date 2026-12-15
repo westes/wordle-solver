@@ -1626,6 +1626,7 @@ reign
 relax
 relay
 relic
+remap
 remit
 remix
 renal
